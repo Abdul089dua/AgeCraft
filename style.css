@@ -1,0 +1,147 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: greenyellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(background.png.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.container{
+    
+    width: 427px;
+    height: 352px;
+    border-radius: 10px;
+    margin-right: 8px;
+
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    
+}
+
+#head{
+    text-align: center;
+    margin-top: 37px;
+    font-size: 42px;
+
+    color:#ffffff
+    
+}
+
+#para{
+    text-align: center;
+    margin-top: 11px;
+    font-size: 20px;
+
+    color:#ffffff
+}
+
+
+
+#dte{
+    align-items: center;
+    display: block;
+    width: 314px;
+    height: 54px;
+    text-align: center;
+    border-radius: 22px;
+    border: none;
+    margin-top: 24px ;
+    margin-left: 55px;
+    padding-right: 30px;
+
+
+    background: rgba(255,255,255,0.2);
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.);
+    color:white;
+    backdrop-filter: blur(5px);
+}
+
+#btn{
+    align-items: center;
+    height: 42px;
+    width: 148px;
+    border-radius: 13px;
+    border: none;
+    
+    
+
+    margin-top: 17px;
+    margin-left: 140px;
+
+    background: linear-gradient(45deg,#1f6dfe,#71a0f8);
+    color: white;
+}
+
+#result{
+    font-size: 33px;
+
+    margin-top: 11px ;
+    margin-left:  117px;
+
+
+}
+
+#element{
+    color: #EF655E;
+}
+
+
+
+@media only screen and (max-width:600px){
+    body{
+        background-size: cover;
+        background-position: center;
+    }
+
+    .container{
+        
+        width: 408px;
+        height: 340px;
+        border-radius: 10px;
+        margin-right: -1px;
+    }
+
+}
+
+@media only screen and (max-width:480px){
+    body{
+        background-size: cover;
+        background-position: center;
+    }
+
+    .container{
+        width: 385px;
+        height: 340px;
+        border-radius: 10px;
+        margin-right: 1px;
+    }
+
+    #dte{
+        margin-top: 24px;
+        margin-left: 33px;
+        padding-right: 30px;
+    }
+
+    #btn{
+        margin-left: 117px;
+        margin-top: 17px;
+    }
+
+    #result{
+        margin-left: 92px;
+    }
+}
